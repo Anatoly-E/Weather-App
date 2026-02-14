@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <title>API Weather broadcast</title>
+  </head>
+  <body>
+    <div class="container">
+      <p class="city-location">city</p>
+      <p class="city-time">dd.mm.yyyy</p>
+      <p class="temperature">temp</p>
+      <p class="cloudly">cloudly</p>
+      <p class="cloudly-img">img</p>
+      <p class="humidity">humidity</p>
+      <p class="wind">wind</p>
+      <select class="choose-city">
+        <option value="" hidden selected>Выберите город</option>
+        <option value="484907">Таганрог</option>
+        <option value="491422">Сочи</option>
+        <option value="688532">Ялта</option>
+        <option value="524894">Москва</option>
+        <option value="538836">Курганинск</option>
+        <option value="542420">Краснодар</option>
+        <option value="1210997">Бангладеш</option>
+      </select>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
